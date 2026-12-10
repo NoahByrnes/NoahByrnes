@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stu — Noah Byrnes</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../theme.js"></script>
+</head>
+<body>
+<p><a href="../">Noah Byrnes</a></p>
+
+<main>
+<article>
+    <h1>Stu</h1>
+    <p class="meta">2026 &middot; <a href="https://stu.noahbyrnes.com">Try the demo</a></p>
+
+  <p>I built Stu for my own company, a seasonal food and beverage business with a team of twelve. It started as a way to experiment with AI on real work, and grew into the system most of our operations ran through. Staff texted Stu's number, and Stu did work.</p>
+
+  <p>Stu knows who's texting from their number and only has the access that person should have. It checks every change in code before making it, and texts the right people when something needs doing.</p>
+
+  <h2>One summer</h2>
+  <ul>
+    <li>Hours saved, April to September: about 275</li>
+    <li>Saved on bookkeeping: $8,000</li>
+    <li>Saved by dropping our scheduling app: $1,200</li>
+    <li>Cost to run: $130 / month</li>
+  </ul>
+
+  <h2>What it did</h2>
+  <p>Stu handled routine work on its own and escalated exceptions to the right person. Anything consequential was reviewed before it went out.</p>
+  <p><b>Books.</b> Receipts and expense claims went straight into QuickBooks. Stu booked about 90% of bank lines on its own.</p>
+  <p><b>Payroll.</b> Stu ran payroll and CRA remittances in QuickBooks from our timesheets.</p>
+  <p><b>Permits.</b> Stu handled permit applications from start to finish, including sending them proactively and following up.</p>
+  <p><b>Scheduling.</b> Stu built the weekly schedule and handled shift swaps and sick calls.</p>
+  <p><b>Forecasting.</b> Stu pulled sales, weather and events to forecast demand for the schedule.</p>
+
+  <h2>How it was built</h2>
+  <p>A single service (Fastify and SQLite) behind a Twilio number, with a role-scoped tool server sitting in front of QuickBooks, Square, our scheduling and inventory system, the bank feed and our knowledge base.</p>
+
+</article>
+</main>
+
+</body>
+</html>

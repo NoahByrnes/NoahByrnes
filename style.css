@@ -1,0 +1,29 @@
+:root { --bg: #fff; --fg: #000; --muted: #777; --link: #00e; --visited: #551a8b; }
+:root[data-theme="dark"] { --bg: #000; --fg: #ddd; --muted: #888; --link: #8ab4f8; --visited: #c58af9; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #000; --fg: #ddd; --muted: #888; --link: #8ab4f8; --visited: #c58af9; }
+}
+
+body {
+  max-width: 40rem;
+  margin: 4rem auto;
+  padding: 0 1.25rem;
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.5;
+  background: var(--bg);
+  color: var(--fg);
+}
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+h1 { font-size: 1.5em; font-weight: normal; }
+h2 { font-size: 1em; margin-top: 2em; }
+.meta { color: var(--muted); }
+.poem { white-space: pre-line; }
+.todo { background: yellow; color: #000; font-size: .8em; }
+
+#theme {
+  position: absolute; top: 1rem; right: 1.25rem;
+  background: none; border: 0; padding: 0;
+  font: inherit; font-size: .85em; color: var(--muted); cursor: pointer;
+}
+.gap { margin-top: 2.5em; }
